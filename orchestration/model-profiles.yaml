@@ -1,0 +1,20 @@
+# DStack 委派时读取。每行按简单、常规、复杂排列，主角色仅作能力参考。
+roles:
+  orchestrator: [L3, L4, L5]
+  explorer:     [L1, L2, L3]
+  researcher:   [L1, L3, L4]
+  architect:    [L3, L4, L5]
+  investigator: [L2, L4, L5]
+  developer:    [L2, L3, L4]
+  reviewer:     [L2, L3, L4]
+  spec_reviewer: [L2, L3, L4]
+  verifier:     [L1, L2, L3]
+
+levels:
+  L1: {model: gpt-6-luna, reasoning_effort: high}
+  L2: {model: gpt-6.2-sol, reasoning_effort: medium, alternate_efforts: [low]}
+  L3: {model: gpt-6.2-sol, reasoning_effort: high, alternate_efforts: [xhigh]}
+  L4: {model: gpt-6.3-astra, reasoning_effort: high, alternate_efforts: [xhigh]}
+  L5: {model: gpt-6.3-astra, reasoning_effort: max, alternate_efforts: [ultra]}
+
+visual: {model: gpt-6.1-terra, reasoning_effort: high}
