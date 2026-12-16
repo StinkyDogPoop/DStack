@@ -46,6 +46,7 @@ $dstack 修复这个问题。相同请求只能生成一条记录，不同请求
 | [任务路径](playbooks/workflows.md) | 10 类任务，区分行为变更、纯重构、只读审查和交付 |
 | [协作协议](orchestration/protocol.md) | 划分写入范围、同步公共契约、交接和独立验收 |
 | [模型调度](orchestration/model-routing.md) | 按难度、风险和可用能力选择模型与推理强度 |
+| [提交检查](verification/commits.md) | 按项目明文规范检查提交，无专门格式时使用 Conventional Commits。默认标题检查器使用 Python 3，无需安装 Git 钩子 |
 | [质量门禁](verification/quality.md) | 检查范围、设计、实现、验证证据和交付权限 |
 | [持续改进](evolution/feedback.md) | 用实际场景检验规则是否改变了开发行为 |
 
