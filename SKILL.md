@@ -13,7 +13,7 @@ description: 跨项目软件工程工作流。处理代码调研、功能开发�
 
 ## 多智能体
 
-主智能体按任务选择单人执行、并行调查、分区开发或独立审查。在委派前按[协作协议 C01–C10](orchestration/protocol.md)固定契约与写入所有权，读[模型路由 C11–C14](orchestration/model-routing.md)并用[能力表](orchestration/model-profiles.yaml)逐项选择模型和推理强度。执行者遵循相同质量要求，只完成自己收到的任务，不重复调度。
+主智能体按任务选择单人执行、并行调查、分区开发或独立审查。即便单人执行，涉及共享环境也先按 [C03](orchestration/protocol.md) 检查其他会话的资源和影响。在委派前按[协作协议 C01–C10](orchestration/protocol.md)固定契约与写入所有权，读[模型路由 C11–C14](orchestration/model-routing.md)并用[能力表](orchestration/model-profiles.yaml)逐项选择模型和推理强度。执行者遵循相同质量要求，只完成自己收到的任务，不重复调度。
 
 ## 行为与测试
 
