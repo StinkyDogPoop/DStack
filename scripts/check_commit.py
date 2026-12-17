@@ -12,5 +12,5 @@ if subject != subject.rstrip():
     sys.exit("提交标题末尾不能有空白")
 
 types = "fix|feat|refactor|perf|test|docs|build|ci|chore|style|revert"
-if not re.fullmatch(rf"({types})(\([^\s()]+\))?!?: \S[^\r\n]*", subject):
-    sys.exit("提交标题需要类型和结果，例如 fix: 修复清空筛选后仍沿用旧值")
+if not re.fullmatch(rf"({types})!?: \S[^\r\n]*", subject):
+    sys.exit("请使用“类型: 结果”，不加模块名。例如 fix: 清空筛选时移除旧条件")
